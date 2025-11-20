@@ -26,8 +26,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         artistCard.innerHTML = `
             <img src="${artist.image}" alt="imagem de ${artist.name}">
-            <h3>${artist.name}</h3>
-            <p>artista</p>
+            <div>
+                <h3>${artist.name}</h3>
+                <p>artista</p>
+            </div>
         `
 
         artistsGrid.appendChild(artistCard);
@@ -39,7 +41,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
         albumCard.innerHTML = `
             <img src="${album.image}" alt="imagem de ${album.name}">
-            <p>${album.name}</p>
+            <div>
+                <h3>${album.name}</h3>
+                <p>${album.artist}</p>
+            </div>
         `
 
         albumsGrid.appendChild(albumCard);
