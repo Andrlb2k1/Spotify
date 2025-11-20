@@ -6,3 +6,5 @@ Links:
 https://cdnjs.com/libraries/font-awesome
 
 https://fontawesome.com/
+
+https://fonts.google.com/
